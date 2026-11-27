@@ -1,0 +1,48 @@
+
+ECG MODEL COMPARISON SUMMARY
+==============================================
+
+Dataset:
+MIT-BIH Arrhythmia Database
+
+Models:
+1. Random Forest
+2. 1D Convolutional Neural Network
+
+TEST RESULTS
+----------------------------------------------
+
+Random Forest:
+Accuracy: 0.8871
+Macro Precision: 0.3717
+Macro Recall: 0.4462
+Macro F1: 0.3988
+
+1D-CNN:
+Accuracy: 0.6436
+Macro Precision: 0.3467
+Macro Recall: 0.3882
+Macro F1: 0.3436
+
+COMPARISON
+----------------------------------------------
+
+Best accuracy: Random Forest
+Best macro F1: Random Forest
+
+INTERPRETATION
+----------------------------------------------
+
+The Random Forest currently has better overall test
+accuracy and macro F1-score than the 1D-CNN.
+
+The CNN detects some ventricular beats effectively,
+but has weak performance on the S and F classes.
+
+Both models show difficulty with minority classes.
+
+Class imbalance is an important limitation of this
+experiment.
+
+These models are research prototypes and are not
+clinically validated diagnostic systems.

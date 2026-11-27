@@ -1,0 +1,3 @@
+model,training_time_minutes,note
+Random Forest,,Not recorded in existing Random Forest metrics
+1D-CNN,0.44063762029012044,Recorded during CNN training

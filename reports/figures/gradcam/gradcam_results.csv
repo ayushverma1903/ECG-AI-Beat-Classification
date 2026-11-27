@@ -1,0 +1,5 @@
+test_index,true_class,predicted_class,prediction_correct,prediction_confidence,correct_example_selected,figure
+1,N,N,True,0.569313645362854,True,D:\ecg\reports\figures\gradcam\gradcam_N.png
+258,S,S,True,0.4984849989414215,True,D:\ecg\reports\figures\gradcam\gradcam_S.png
+1906,V,V,True,0.9834061861038208,True,D:\ecg\reports\figures\gradcam\gradcam_V.png
+23991,F,F,True,0.43317630887031555,True,D:\ecg\reports\figures\gradcam\gradcam_F.png

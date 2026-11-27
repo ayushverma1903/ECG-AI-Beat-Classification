@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+.env.*
+
+# Raw MIT-BIH dataset
+data/raw/
+
+# Python cache and temporary files
+.pytest_cache/
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
